@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1563-stone-game-v](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1563-stone-game-v) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1872-stone-game-viii](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0835-image-overlap](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/0835-image-overlap) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1582-special-positions-in-a-binary-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3665-twisted-mirror-path-count](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3665-twisted-mirror-path-count) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -154,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3310-remove-methods-from-project](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/code-with-ankit187/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph Theory
